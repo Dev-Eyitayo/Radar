@@ -40,6 +40,19 @@
   },
   {
     "organization": "Moniepoint",
+    "title": "Hardware Engineer",
+    "category": "Tech / Early-Career Role",
+    "location": "Lagos, Nigeria",
+    "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4883663101",
+    "portal_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4883663101",
+    "description": "Who We Are Moniepoint Inc. is Africa’s all-in-one financial platform, helping 20 million businesses and individuals access seamless payments, banking, credit, cross-border, and business management tools each month.&nbsp; As Nigeria’s largest merchant acquirer, we power most of the country’s point-of...",
+    "nysc_status": "No NYSC Required / Tech Track",
+    "nysc_reason": "Eligible: No NYSC barrier specified",
+    "id": "d489f76519da6b8146b9589c272b736367cc73dfad72f5331d468d87bc468a3b",
+    "is_brand_new": false
+  },
+  {
+    "organization": "Moniepoint",
     "title": "Resident Internal Control Officer - Abuja",
     "category": "Tech / Early-Career Role",
     "location": "Rivers, Nigeria",
@@ -49,7 +62,7 @@
     "nysc_status": "No NYSC Required / Tech Track",
     "nysc_reason": "Eligible: No NYSC barrier specified",
     "id": "1aa53da7ad26e001966f1e1000e197fb25018695142cd75383db074e6471ffe2",
-    "is_brand_new": true
+    "is_brand_new": false
   },
   {
     "organization": "Moniepoint",
@@ -62,7 +75,7 @@
     "nysc_status": "No NYSC Required / Tech Track",
     "nysc_reason": "Eligible: No NYSC barrier specified",
     "id": "f3a5f023f442888c2f665fd5c2c55d6cb06b059fba639caa59495f1c0b9ec444",
-    "is_brand_new": true
+    "is_brand_new": false
   },
   {
     "organization": "Moniepoint",
@@ -75,7 +88,7 @@
     "nysc_status": "No NYSC Required / Tech Track",
     "nysc_reason": "Eligible: No NYSC barrier specified",
     "id": "76d55722a477b10265b89eb10d79d3f689814bb80186113fe7a362cb4a4b2ab7",
-    "is_brand_new": true
+    "is_brand_new": false
   },
   {
     "organization": "Moniepoint",
@@ -88,7 +101,7 @@
     "nysc_status": "No NYSC Required / Tech Track",
     "nysc_reason": "Eligible: No NYSC barrier specified",
     "id": "df7d11d74ca04a1a2cb928c2c046bce7f8c5dcbbdb5e42b9f684f930df1864b4",
-    "is_brand_new": true
+    "is_brand_new": false
   },
   {
     "organization": "Moniepoint",
@@ -101,7 +114,7 @@
     "nysc_status": "No NYSC Required / Tech Track",
     "nysc_reason": "Eligible: No NYSC barrier specified",
     "id": "ba668d35f782fddd2b877c6075535052c8157617f3753b22c418b2377586f132",
-    "is_brand_new": true
+    "is_brand_new": false
   },
   {
     "organization": "Kuda Bank",
@@ -114,32 +127,6 @@
     "nysc_status": "No NYSC Required / Skills-First",
     "nysc_reason": "Eligible: No NYSC barrier specified",
     "id": "a8d6bde10a631b93b28f52e629fb4762c2fab357a3405f99d539f114b541f619",
-    "is_brand_new": false
-  },
-  {
-    "organization": "FairMoney",
-    "title": "Android Engineer",
-    "category": "Fintech / Tech Scaleup",
-    "location": "Lagos, Nigeria",
-    "apply_url": "https://apply.workable.com/fairmoney/j/BD654BACB7/",
-    "portal_url": "https://apply.workable.com/fairmoney/j/BD654BACB7/",
-    "description": "Open position at FairMoney (Lagos, Nigeria).",
-    "nysc_status": "No NYSC Required / Skills-First",
-    "nysc_reason": "Eligible: No NYSC barrier specified",
-    "id": "69d76599236f4ad114f11cf02cdb2e6641aed3ee89c6228bec51612fcb5ed19e",
-    "is_brand_new": false
-  },
-  {
-    "organization": "FairMoney",
-    "title": "Payroll Associate",
-    "category": "Fintech / Tech Scaleup",
-    "location": "Lagos, Nigeria",
-    "apply_url": "https://apply.workable.com/fairmoney/j/BE6A6294C3/",
-    "portal_url": "https://apply.workable.com/fairmoney/j/BE6A6294C3/",
-    "description": "Open position at FairMoney (Lagos, Nigeria).",
-    "nysc_status": "No NYSC Required / Skills-First",
-    "nysc_reason": "Eligible: No NYSC barrier specified",
-    "id": "152c0229145cf94484584b440e8a8ad38d276f8b1bab55800962c465b20aae4a",
     "is_brand_new": false
   },
   {
@@ -325,126 +312,6 @@
     "description": "Active research lab under Dr. Olubayo Adekanmbi / Lead Research Scientists focusing on Financial inclusion modeling, multilingual voice AI for micro-merchants, and edtech impact evaluation. Welcomes fresh graduates for research software & data tasks.",
     "nysc_status": "No NYSC Required (Academic Appointment)",
     "nysc_reason": "Academic lab contracts and graduate RA roles are evaluated on coding & analytical skills without NYSC prerequisite.",
-    "is_brand_new": false
-  },
-  {
-    "id": "b0615f6b5c45794acf6d897ad7c824583f39b76147b130d3247892ede04d5a11",
-    "organization": "Active Research Lab (Preprint)",
-    "department": "Computational Science / AI",
-    "title": "Research Lab Lead on: Screening Communal Water Point Functionality and Nominal Capacity in Rural ...",
-    "pi_name": "Rafiu Adekoya Badekale",
-    "pi_role": "Publishing Authors & Principal Investigators",
-    "email": "Contact via http://arxiv.org/abs/2611.35761v1",
-    "category": "Academic Research Assistant",
-    "location": "Nigeria / West Africa Research",
-    "lab_url": "http://arxiv.org/abs/2611.35761v1",
-    "apply_url": "http://arxiv.org/abs/2611.35761v1",
-    "research_focus": "Screening Communal Water Point Functionality and Nominal Capacity in Rural Nigeria: A Geospatial Machine Learning Approach Using an Open Water Point Registry",
-    "pitch_angle": "Referencing their recent paper published on 2026-11-26 and offering to build API pipelines, test harnesses, or data scrapers.",
-    "description": "Rural households in Nigeria depend on communal water points that fail often and are monitored rarely, yet planners lack estimates for each Local Government Area (LGA). We build a r...",
-    "published_date": "2026-11-26",
-    "nysc_status": "No NYSC Required (Direct Author Outreach)",
-    "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
-    "is_brand_new": true
-  },
-  {
-    "id": "c719da3e09b92e3ae2c629555c9f105fa5bfaf5c8113afd97e48ae28ec462c12",
-    "organization": "Active Research Lab (Preprint)",
-    "department": "Computational Science / AI",
-    "title": "Research Lab Lead on: Cross-cultural Adaptation of Recipes for Low-Resource Languages: A Benchmar...",
-    "pi_name": "Nuhu Ibrahim, Maryam Abdulazeez, Fatsuma Jauro",
-    "pi_role": "Publishing Authors & Principal Investigators",
-    "email": "Contact via http://arxiv.org/abs/2611.22708v1",
-    "category": "Academic Research Assistant",
-    "location": "Nigeria / West Africa Research",
-    "lab_url": "http://arxiv.org/abs/2611.22708v1",
-    "apply_url": "http://arxiv.org/abs/2611.22708v1",
-    "research_focus": "Cross-cultural Adaptation of Recipes for Low-Resource Languages: A Benchmark and Multilingual Culinary Lexicon for Hausa, Yorùbá, and Igbo",
-    "pitch_angle": "Referencing their recent paper published on 2026-11-17 and offering to build API pipelines, test harnesses, or data scrapers.",
-    "description": "Recent multilingual large language models (LLMs) have improved machine translation, yet culturally adaptive translation for low-resource languages (LRLs) remains underexplored. Thi...",
-    "published_date": "2026-11-17",
-    "nysc_status": "No NYSC Required (Direct Author Outreach)",
-    "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
-    "is_brand_new": false
-  },
-  {
-    "id": "1422ef097fd0896f4640ab21e421bc11bae7794f1de5b91d164903d82b243ff0",
-    "organization": "Active Research Lab (Preprint)",
-    "department": "Computational Science / AI",
-    "title": "Research Lab Lead on: Occlusion for Free: Detecting Occlusion from the Disagreement Between Two M...",
-    "pi_name": "Chibueze Praise Onyenweaku, Toyibat Adele, Sikirulahi Opeyemi Abdulkareem",
-    "pi_role": "Publishing Authors & Principal Investigators",
-    "email": "Contact via http://arxiv.org/abs/2611.06899v1",
-    "category": "Academic Research Assistant",
-    "location": "Nigeria / West Africa Research",
-    "lab_url": "http://arxiv.org/abs/2611.06899v1",
-    "apply_url": "http://arxiv.org/abs/2611.06899v1",
-    "research_focus": "Occlusion for Free: Detecting Occlusion from the Disagreement Between Two Monocular Distance Cues",
-    "pitch_angle": "Referencing their recent paper published on 2026-11-04 and offering to build API pipelines, test harnesses, or data scrapers.",
-    "description": "Knowing that a pedestrian is occluded is useful to a robot even when the detector cannot recover the hidden pixels, but occlusion estimators are normally trained on occlusion annot...",
-    "published_date": "2026-11-04",
-    "nysc_status": "No NYSC Required (Direct Author Outreach)",
-    "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
-    "is_brand_new": false
-  },
-  {
-    "id": "b0e8ca2010df6bbbfa6f8b78da4ae9502d1cb764a191c36de87c2ed23c83d84a",
-    "organization": "Active Research Lab (Preprint)",
-    "department": "Computational Science / AI",
-    "title": "Research Lab Lead on: ALTO: African and Levantine Tech-Facilitated Gender-Based Violence Corpus...",
-    "pi_name": "Tianwei Zhang, Ivy Njoki Nyagwencha, Zahraa Dirani",
-    "pi_role": "Publishing Authors & Principal Investigators",
-    "email": "Contact via http://arxiv.org/abs/2611.06706v3",
-    "category": "Academic Research Assistant",
-    "location": "Nigeria / West Africa Research",
-    "lab_url": "http://arxiv.org/abs/2611.06706v3",
-    "apply_url": "http://arxiv.org/abs/2611.06706v3",
-    "research_focus": "ALTO: African and Levantine Tech-Facilitated Gender-Based Violence Corpus",
-    "pitch_angle": "Referencing their recent paper published on 2026-11-04 and offering to build API pipelines, test harnesses, or data scrapers.",
-    "description": "Tech-facilitated gender based violence (TFGBV) is a pervasive online harm affecting women and gender minority groups through its many direct and covert forms. Current models and an...",
-    "published_date": "2026-11-04",
-    "nysc_status": "No NYSC Required (Direct Author Outreach)",
-    "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
-    "is_brand_new": true
-  },
-  {
-    "id": "19a5d9ce709fba6d97673affcbae07e194d50292be4bf1ce90099e3bf26947c2",
-    "organization": "Active Research Lab (Preprint)",
-    "department": "Computational Science / AI",
-    "title": "Research Lab Lead on: Aligning Large Language Models for Safety in African Languages: A Case Stud...",
-    "pi_name": "Valdini Douglace Lemofouet, Blessing Ngozi Uzor, Paula Chikaodinaka Anyanwu",
-    "pi_role": "Publishing Authors & Principal Investigators",
-    "email": "Contact via http://arxiv.org/abs/2610.37245v1",
-    "category": "Academic Research Assistant",
-    "location": "Nigeria / West Africa Research",
-    "lab_url": "http://arxiv.org/abs/2610.37245v1",
-    "apply_url": "http://arxiv.org/abs/2610.37245v1",
-    "research_focus": "Aligning Large Language Models for Safety in African Languages: A Case Study of Hausa",
-    "pitch_angle": "Referencing their recent paper published on 2026-10-27 and offering to build API pipelines, test harnesses, or data scrapers.",
-    "description": "Safety alignment research for large language models (LLMs) remains concentrated on high-resource languages, leaving open how existing alignment methods perform in low-resource, cul...",
-    "published_date": "2026-10-27",
-    "nysc_status": "No NYSC Required (Direct Author Outreach)",
-    "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
-    "is_brand_new": false
-  },
-  {
-    "id": "1eefb9c13af5bc87b82bfa55ed546f85c76083a2ec1401d53f65e35b3da0fe95",
-    "organization": "Active Research Lab (Preprint)",
-    "department": "Computational Science / AI",
-    "title": "Research Lab Lead on: Interpretable AI plus Handheld, Portable Retinal Photographs: A Low-Cost Gl...",
-    "pi_name": "Charis Y. N. Chiang, Tarela Sarimiye, Adeyinka Ashaye",
-    "pi_role": "Publishing Authors & Principal Investigators",
-    "email": "Contact via http://arxiv.org/abs/2609.25697v1",
-    "category": "Academic Research Assistant",
-    "location": "Nigeria / West Africa Research",
-    "lab_url": "http://arxiv.org/abs/2609.25697v1",
-    "apply_url": "http://arxiv.org/abs/2609.25697v1",
-    "research_focus": "Interpretable AI plus Handheld, Portable Retinal Photographs: A Low-Cost Glaucoma Screening Solution for West Africa",
-    "pitch_angle": "Referencing their recent paper published on 2026-09-22 and offering to build API pipelines, test harnesses, or data scrapers.",
-    "description": "Purpose: To develop and evaluate an interpretable artificial intelligence (AI) framework for glaucoma screening from low-cost portable, handheld retinal fundus photographs in a Wes...",
-    "published_date": "2026-09-22",
-    "nysc_status": "No NYSC Required (Direct Author Outreach)",
-    "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
     "is_brand_new": false
   }
 ]
