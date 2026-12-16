@@ -1,19 +1,6 @@
 [
   {
     "organization": "Moniepoint",
-    "title": "Data Entry Officer (Delta)",
-    "category": "Tech / Early-Career Role",
-    "location": "Delta, Nigeria",
-    "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4828394101",
-    "portal_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4828394101",
-    "description": "Who We Are Moniepoint Inc. is Africa’s all-in-one financial platform, helping 20 million businesses and individuals access seamless payments, banking, credit, cross-border, and business management tools each month.&nbsp; As Nigeria’s largest merchant acquirer, we power most of the country’s point-of...",
-    "nysc_status": "No NYSC Required / Tech Track",
-    "nysc_reason": "Eligible: No NYSC barrier specified",
-    "id": "eb495bd106ac46b5f985651305c0a9615d4ec321e376793aab6c8925f63da764",
-    "is_brand_new": false
-  },
-  {
-    "organization": "Moniepoint",
     "title": "Financial Planning Analyst",
     "category": "Tech / Early-Career Role",
     "location": "Remote, Nigeria",
@@ -289,6 +276,26 @@
     "is_brand_new": false
   },
   {
+    "id": "0ab215a681d18e7a66abe0cd44ba680c34ba4f8930ebdfb31b6b0e6767a9d795",
+    "organization": "Active Research Lab (Preprint)",
+    "department": "Computational Science / AI",
+    "title": "Research Lab Lead on: A Bayesian-Neural Small Area Estimation Framework for Food Crisis Forecasti...",
+    "pi_name": "William Ogallo, Kevin Mo, Duccio Piovani",
+    "pi_role": "Publishing Authors & Principal Investigators",
+    "email": "Contact via http://arxiv.org/abs/2612.21233v1",
+    "category": "Academic Research Assistant",
+    "location": "Nigeria / West Africa Research",
+    "lab_url": "http://arxiv.org/abs/2612.21233v1",
+    "apply_url": "http://arxiv.org/abs/2612.21233v1",
+    "research_focus": "A Bayesian-Neural Small Area Estimation Framework for Food Crisis Forecasting with High-Frequency Household Surveys",
+    "pitch_angle": "Referencing their recent paper published on 2026-12-13 and offering to build API pipelines, test harnesses, or data scrapers.",
+    "description": "High-frequency household phone surveys promise timely early warning of food crises, but at the district (Admin-2) level they are sparse and unrepresentative. With the World Food Pr...",
+    "published_date": "2026-12-13",
+    "nysc_status": "No NYSC Required (Direct Author Outreach)",
+    "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
+    "is_brand_new": true
+  },
+  {
     "id": "b0615f6b5c45794acf6d897ad7c824583f39b76147b130d3247892ede04d5a11",
     "organization": "Active Research Lab (Preprint)",
     "department": "Computational Science / AI",
@@ -324,26 +331,6 @@
     "pitch_angle": "Referencing their recent paper published on 2026-11-17 and offering to build API pipelines, test harnesses, or data scrapers.",
     "description": "Recent multilingual large language models (LLMs) have improved machine translation, yet culturally adaptive translation for low-resource languages (LRLs) remains underexplored. Thi...",
     "published_date": "2026-11-17",
-    "nysc_status": "No NYSC Required (Direct Author Outreach)",
-    "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
-    "is_brand_new": false
-  },
-  {
-    "id": "1422ef097fd0896f4640ab21e421bc11bae7794f1de5b91d164903d82b243ff0",
-    "organization": "Active Research Lab (Preprint)",
-    "department": "Computational Science / AI",
-    "title": "Research Lab Lead on: Occlusion for Free: Detecting Occlusion from the Disagreement Between Two M...",
-    "pi_name": "Chibueze Praise Onyenweaku, Toyibat Adele, Sikirulahi Opeyemi Abdulkareem",
-    "pi_role": "Publishing Authors & Principal Investigators",
-    "email": "Contact via http://arxiv.org/abs/2611.06899v1",
-    "category": "Academic Research Assistant",
-    "location": "Nigeria / West Africa Research",
-    "lab_url": "http://arxiv.org/abs/2611.06899v1",
-    "apply_url": "http://arxiv.org/abs/2611.06899v1",
-    "research_focus": "Occlusion for Free: Detecting Occlusion from the Disagreement Between Two Monocular Distance Cues",
-    "pitch_angle": "Referencing their recent paper published on 2026-11-04 and offering to build API pipelines, test harnesses, or data scrapers.",
-    "description": "Knowing that a pedestrian is occluded is useful to a robot even when the detector cannot recover the hidden pixels, but occlusion estimators are normally trained on occlusion annot...",
-    "published_date": "2026-11-04",
     "nysc_status": "No NYSC Required (Direct Author Outreach)",
     "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
     "is_brand_new": false
