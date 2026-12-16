@@ -14,19 +14,6 @@
   },
   {
     "organization": "Moniepoint",
-    "title": "Hardware Engineer",
-    "category": "Tech / Early-Career Role",
-    "location": "Lagos, Nigeria",
-    "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4883663101",
-    "portal_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4883663101",
-    "description": "Who We Are Moniepoint Inc. is Africa’s all-in-one financial platform, helping 20 million businesses and individuals access seamless payments, banking, credit, cross-border, and business management tools each month.&nbsp; As Nigeria’s largest merchant acquirer, we power most of the country’s point-of...",
-    "nysc_status": "No NYSC Required / Tech Track",
-    "nysc_reason": "Eligible: No NYSC barrier specified",
-    "id": "d489f76519da6b8146b9589c272b736367cc73dfad72f5331d468d87bc468a3b",
-    "is_brand_new": false
-  },
-  {
-    "organization": "Moniepoint",
     "title": "Resident Internal Control Officer - Abuja",
     "category": "Tech / Early-Career Role",
     "location": "Rivers, Nigeria",
@@ -293,7 +280,7 @@
     "published_date": "2026-12-13",
     "nysc_status": "No NYSC Required (Direct Author Outreach)",
     "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
-    "is_brand_new": true
+    "is_brand_new": false
   },
   {
     "id": "b0615f6b5c45794acf6d897ad7c824583f39b76147b130d3247892ede04d5a11",
