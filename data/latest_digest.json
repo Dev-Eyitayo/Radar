@@ -10,7 +10,7 @@
     "nysc_status": "No NYSC Required / Tech Track",
     "nysc_reason": "Eligible: No NYSC barrier specified",
     "id": "b5bd9ac351d0b7cabdd1d23cbd9184d36cc14afa5b1560959f65802ea1222d56",
-    "is_brand_new": true
+    "is_brand_new": false
   },
   {
     "organization": "Moniepoint",
@@ -241,7 +241,7 @@
     "published_date": "2026-12-19",
     "nysc_status": "No NYSC Required (Direct Author Outreach)",
     "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
-    "is_brand_new": true
+    "is_brand_new": false
   },
   {
     "id": "c12beb20af8bd72eb99cc635224766a8909cc873f10d963c28256b0713de075e",
@@ -261,7 +261,7 @@
     "published_date": "2026-12-18",
     "nysc_status": "No NYSC Required (Direct Author Outreach)",
     "nysc_reason": "Academic collaboration and RA support for published preprints have zero NYSC requirements.",
-    "is_brand_new": true
+    "is_brand_new": false
   },
   {
     "id": "0ab215a681d18e7a66abe0cd44ba680c34ba4f8930ebdfb31b6b0e6767a9d795",
